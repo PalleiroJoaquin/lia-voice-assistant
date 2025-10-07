@@ -1,0 +1,9 @@
+﻿vosk
+pyttsx3
+sounddevice
+soundfile
+requests
+python-dotenv
+PyYAML
+rich
+typer[all]
