@@ -57,7 +57,7 @@ models/vosk-model-es-0.42/
 
 Crea un archivo .env en la raíz del proyecto:
 
-VOSK_MODEL_PATH="C:/Users/palle/OneDrive/Escritorio/lia-voice-assistant/models/vosk-model-es-0.42"
+VOSK_MODEL_PATH="C:/Users/lia-voice-assistant/models/vosk-model-es-0.42"
 DOLAR_API="https://dolarapi.com/v1/dolares"
 
 Ejecutá el asistente:
